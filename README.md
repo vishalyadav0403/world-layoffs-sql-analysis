@@ -1,7 +1,5 @@
 # World Layoffs SQL Analysis
 
-## 📌 **world-layoffs-sql-analysis**
-
 ## 📊 Project Overview
 This project focuses on **data cleaning and exploratory data analysis (EDA)** of a global layoffs dataset using **SQL**.
 It uncovers trends in layoffs across companies, industries, countries, funding stages, and time periods.
