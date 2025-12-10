@@ -1,7 +1,6 @@
 # World Layoffs SQL Analysis
 
-## 📌 Repository Name
-**world-layoffs-sql-analysis**
+## 📌 **world-layoffs-sql-analysis**
 
 ## 📊 Project Overview
 This project focuses on **data cleaning and exploratory data analysis (EDA)** of a global layoffs dataset using **SQL**.
