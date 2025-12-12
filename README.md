@@ -46,7 +46,7 @@ The analysis includes:
 
 ## 🛠️ SQL Concepts Used
 - Common Table Expressions (CTEs)
-- Window Functions (`ROW_NUMBER`, `DENSE_RANK`, rolling totals)
+- Window Functions (`ROW_NUMBER`, `DENSE_RANK`, `Rolling_Totals`)
 - Aggregate Functions (`SUM`, `AVG`, `MAX`)
 - Date manipulation
 - Data standardization techniques
